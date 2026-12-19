@@ -1,0 +1,14 @@
+{
+  "name": "dice-club",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/game.test.js",
+    "test:mobile": "node tests/mobile.cjs",
+    "format": "prettier --write web tests"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "prettier": "3.6.2"
+  }
+}
